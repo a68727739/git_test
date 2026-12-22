@@ -1,0 +1,6 @@
+print("sample_03")
+print("hello world")
+print("hello world")
+print("hello world")
+print("hello world")
+print("hello world")
